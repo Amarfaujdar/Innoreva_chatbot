@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Chatbot</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        .container { border: 1px solid #ccc; padding: 20px; border-radius: 8px; }
+        .section { margin-bottom: 20px; }
+        textarea { width: 100%; height: 100px; }
+        #chat-history { height: 300px; overflow-y: scroll; border: 1px solid #eee; padding: 10px; margin-bottom: 10px; background: #f9f9f9; }
+        .user-msg { color: blue; text-align: right; margin: 5px; }
+        .bot-msg { color: green; text-align: left; margin: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Innoreva Local RAG Chatbot</h1>
+        
+        <div class="section">
+            <h3>1. Upload Document</h3>
+            <input type="file" id="fileInput">
+            <button onclick="uploadFile()">Upload</button>
+            <p id="uploadStatus"></p>
+        </div>
+
+        <div class="section">
+            <h3>2. Chat</h3>
+            <div id="chat-history"></div>
+            <textarea id="questionInput" placeholder="Type your question here..."></textarea>
+            <br>
+            <button onclick="askQuestion()">Ask</button>
+        </div>
+    </div>
+
+    <script>
+        const API_URL = "http://localhost:8001";
+
+        async function uploadFile() {
+            const fileInput = document.getElementById('fileInput');
+            const file = fileInput.files[0];
+            if (!file) {
+                alert("Please select a file first.");
+                return;
+            }
+
+            const formData = new FormData();
+            formData.append("file", file);
+
+            document.getElementById('uploadStatus').innerText = "Uploading...";
+
+            try {
+                const response = await fetch(`${API_URL}/upload`, {
+                    method: 'POST',
+                    body: formData
+                });
+                const result = await response.json();
+                if (response.ok) {
+                    document.getElementById('uploadStatus').innerText = "Success: " + result.message;
+                } else {
+                    document.getElementById('uploadStatus').innerText = "Error: " + result.detail;
+                }
+            } catch (error) {
+                document.getElementById('uploadStatus').innerText = "Error: " + error.message;
+            }
+        }
+
+        async function askQuestion() {
+            const questionInput = document.getElementById('questionInput');
+            const question = questionInput.value;
+            if (!question) return;
+
+            const chatHistory = document.getElementById('chat-history');
+            chatHistory.innerHTML += `<div class='user-msg'><strong>You:</strong> ${question}</div>`;
+            questionInput.value = "";
+
+            try {
+                const response = await fetch(`${API_URL}/chat`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ question: question })
+                });
+                const result = await response.json();
+                
+                if (response.ok) {
+                    chatHistory.innerHTML += `<div class='bot-msg'><strong>Bot:</strong> ${result.answer}</div>`;
+                } else {
+                    chatHistory.innerHTML += `<div class='bot-msg' style='color:red'><strong>Error:</strong> ${result.detail}</div>`;
+                }
+            } catch (error) {
+                chatHistory.innerHTML += `<div class='bot-msg' style='color:red'><strong>Error:</strong> ${error.message}</div>`;
+            }
+            chatHistory.scrollTop = chatHistory.scrollHeight;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+INFO:     Started server process [8448]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+Initializing Embeddings...
+Starting uvicorn server...
+INFO:     127.0.0.1:63706 - "GET / HTTP/1.1" 200 OK
+Received file upload: test_doc.txt
+File saved to uploads\test_doc.txt
+--- INGESTING: uploads\test_doc.txt ---
+--- CREATED 1 KNOWLEDGE CHUNKS ---
+INFO:     127.0.0.1:63711 - "POST /upload HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63727 - "POST /chat HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:54907 - "GET /ui HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60131 - "GET /ui HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60131 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63675 - "GET /ui/docs HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51860 - "GET /ui HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53167 - "GET /ui HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54277 - "GET /ui HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64121 - "GET /ui/docs HTTP/1.1" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [8448]

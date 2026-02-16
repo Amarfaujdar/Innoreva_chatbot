@@ -1,0 +1,43 @@
+ABOUT US
+WHO ARE WE?
+Team Innoreva is a research-oriented team that places a strong emphasis on providing innovative and cutting-edge solutions to challenges faced by the real world.
+
+WHAT'S OUR PURPOSE?
+Team Innoreva fosters a creative and innovative environment for developing groundbreaking solutions. We integrate various domains of technology and push the boundaries of technological advancements.
+
+WHAT ARE OUR MAIN DOMAINS?
+Since its formation in 2018, the team has been dedicated to exploring the domains of IOT, ROBOTICS, WEB/APP DEVELOPMENT, and MACHINE LEARNING/AI.
+
+ACHIEVEMENTS:
+1. Best Student Exhibitor at the International Conference on Range Technology 2023, organized by DRDO.
+2. Reached the finals of the Data Science Competition organized by IIM Kashipur in 2023.
+3. Selected for the UBA (Unnat Bharat Abhiyan) Project in 2022.
+4. Ranked among the top 9 teams in the DTU ML quest in 2021.
+5. Secured four out of seven positions in the SIH 2020 Internal Hackathon held at NIT Jamshedpur.
+6. Advanced to semi final Flipkart GRID 2.0 with a project on Invoice Image Pre-processing in 2023.
+7. Published two IEEE conference papers in the field of IoT in 2019.
+8. Published a research paper on NLP text summarization in 2022.
+9. Achieved the 3rd Runner-up position in the ML contest conducted by IIT Hyderabad in 2023.
+10. Secured 1st position in the National Level ML Hackathon conducted by Pickl.Ai in 2023.
+11. Ranked among the top 20 teams from pan-India in the TATA Grand Indian IoT Innovation Challenge, 2018.
+
+PROJECTS:
+- LOW-COST AUTOMATIC MULTIPLE URINAL FLUSH SYSTEM
+- PORTABLE SMART SAFETY DEVICE WITH LOCKET BASED ON IoT
+- AUTONOMOUS DRONE BASED PAINTING EQUIPMENT
+- IoT-BASED HUMAN COLLABORATIVE HUMANOID ROBOT
+
+MEMBERS (POR HOLDERS):
+- Dr. Jayendra Kumar (Professor In-charge)
+- Dr. Basudeba Behra (Co-Professor in-charge)
+- Ayush Kumar Agrawal (Mentor)
+- Basundhara Singhdeo (President)
+- Ankit Aryan (Vice President)
+- Harshit Singh (IoT Head)
+- Unnati Chaurasia (Web Head)
+- Sumani Kumari (App Head)
+- Chandan Pandey (ML/AI Head)
+- Shyamli Rupam (Product Development Head)
+- Kumar Raunak (Innovation head)
+- Prem Kumar Tudu (Content Head)
+- Ravi (Treasurer)

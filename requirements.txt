@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+langchain-community
+langchain-ollama
+faiss-cpu
+langchain-text-splitters
+langgraph
+pypdf
+docx2txt
+unstructured
+pandas
+markdown
